@@ -1,0 +1,8 @@
+streamlit
+langchain
+langchain-experimental
+pandas
+scikit-learn
+xgboost
+transformers  # Needed for BERT embeddings
+torch         # PyTorch backend for Hugging Face
