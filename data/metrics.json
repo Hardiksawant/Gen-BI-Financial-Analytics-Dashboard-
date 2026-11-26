@@ -1,0 +1,117 @@
+{
+  "n_rows": 360,
+  "n_categories": 6,
+  "categories": [
+    "Dining",
+    "Entertainment",
+    "Groceries",
+    "Income",
+    "Transport",
+    "Utilities"
+  ],
+  "main_model": "embedding_logreg",
+  "unseen_merchants": {
+    "n_train": 270,
+    "n_test": 90,
+    "n_test_merchants": 18,
+    "scores": {
+      "embedding_logreg": {
+        "accuracy": 0.856,
+        "macro_f1": 0.837
+      },
+      "embedding_xgboost": {
+        "accuracy": 0.289,
+        "macro_f1": 0.273
+      },
+      "tfidf_logreg": {
+        "accuracy": 0.178,
+        "macro_f1": 0.15
+      }
+    },
+    "main_model_errors": [
+      {
+        "description": "SQ *UBER TRIP",
+        "category": "Transport",
+        "predicted": "Dining"
+      },
+      {
+        "description": "CHECKCARD 07/11 UBER TRIP 26162",
+        "category": "Transport",
+        "predicted": "Dining"
+      },
+      {
+        "description": "UBER TRIP #28321",
+        "category": "Transport",
+        "predicted": "Dining"
+      },
+      {
+        "description": "UBER TRIP POS 72457",
+        "category": "Transport",
+        "predicted": "Dining"
+      },
+      {
+        "description": "UBER TRIP POS 49923",
+        "category": "Transport",
+        "predicted": "Dining"
+      },
+      {
+        "description": "MTA NYCT SEATTLE WA",
+        "category": "Transport",
+        "predicted": "Dining"
+      },
+      {
+        "description": "PURCHASE AUTHORIZED ON 09/01 MTA NYCT",
+        "category": "Transport",
+        "predicted": "Utilities"
+      },
+      {
+        "description": "MTA NYCT *JPUJS0RA",
+        "category": "Transport",
+        "predicted": "Utilities"
+      },
+      {
+        "description": "MTA NYCT *YNUM9UMR",
+        "category": "Transport",
+        "predicted": "Utilities"
+      },
+      {
+        "description": "MTA NYCT POS 94640",
+        "category": "Transport",
+        "predicted": "Utilities"
+      },
+      {
+        "description": "MCDONALDS *FUUD97RD",
+        "category": "Dining",
+        "predicted": "Groceries"
+      },
+      {
+        "description": "TICKETMASTER CHICAGO IL",
+        "category": "Entertainment",
+        "predicted": "Utilities"
+      },
+      {
+        "description": "ALDI *3VM0XFEH",
+        "category": "Groceries",
+        "predicted": "Income"
+      }
+    ]
+  },
+  "random_rows": {
+    "n_train": 288,
+    "n_test": 72,
+    "scores": {
+      "embedding_logreg": {
+        "accuracy": 1.0,
+        "macro_f1": 1.0
+      },
+      "embedding_xgboost": {
+        "accuracy": 0.917,
+        "macro_f1": 0.919
+      },
+      "tfidf_logreg": {
+        "accuracy": 1.0,
+        "macro_f1": 1.0
+      }
+    }
+  }
+}
